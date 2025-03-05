@@ -5,7 +5,7 @@
 - Django: 빠른 개발과 유지보수가 가능하고, ORM으로 DB 연동이 편리함.
 - PostgreSQL: 안정성과 성능이 뛰어나고, 트랜잭션 관리와 확장성이 좋음.
 - Docker: 개발 환경을 통일하고 배포를 간소화하여 일관된 운영 가능.
-- GitHub Actions: CI/CD 자동화로 Docker 이미지를 빌드하고 Docker Hub에 업로드해 배포 효율을 높임.
+- Docker Compose : postgresql docker와 django docker를 동시에 관리할 수 있음, 평가자의 환경에서도 실행가능하도록 함.
 
 # 아키텍처
-![Grepp 과제](https://github.com/user-attachments/assets/3b38bc5e-072c-4c78-9a62-1dfe18553e38)
+![Grepp 과제 (1)](https://github.com/user-attachments/assets/9c50447d-175a-4153-b423-dcaa0b040744)

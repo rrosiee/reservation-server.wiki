@@ -1,1 +1,11 @@
-Welcome to the reservation-server wiki!
+# 프로젝트 목표
+기업 고객이 채용 시험 일정을 예약하고, 프로그래머스 어드민이 예약을 확정하는 과정에서 사용자별 **권한 분기처리**를 상세히 하고, **동시간대 50000명의 인원까지만** 채용 시험을 볼 수 있도록 제한하는 것을 목표로 함
+
+# 사용 기술
+- Django: 빠른 개발과 유지보수가 가능하고, ORM으로 DB 연동이 편리함.
+- PostgreSQL: 안정성과 성능이 뛰어나고, 트랜잭션 관리와 확장성이 좋음.
+- Docker: 개발 환경을 통일하고 배포를 간소화하여 일관된 운영 가능.
+- GitHub Actions: CI/CD 자동화로 Docker 이미지를 빌드하고 Docker Hub에 업로드해 배포 효율을 높임.
+
+# 아키텍처
+![Grepp 과제](https://github.com/user-attachments/assets/3b38bc5e-072c-4c78-9a62-1dfe18553e38)
